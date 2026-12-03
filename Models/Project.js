@@ -11,14 +11,13 @@ const projectSchema = new mongoose.Schema({
         type: String
     },
     status:{
-        type: String,
-        default: "Not Started"
+        type:String,
+        enum: ["planning", "In Progress", "Completed"],
+        
     },
-    progress:{
-        type: Number,
-        default: 0
+    startdate:{
+        type:Date
     },
-    
     duedate:{
         type:Date
     }

@@ -10,4 +10,4 @@ projectRouter.get('/getdata/:id',getProjectById);
 projectRouter.put('/editproject/:id',EditProjects);
 projectRouter.delete('/deleteproject/:id',DeleteProjects);
 
-export default projectRouter;
+export default projectRouter; 

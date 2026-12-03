@@ -20,7 +20,14 @@ const UserSchema = new mongoose.Schema({
 
     role:{
         type:String,
-        enum:['Admin','developer']
+        enum:['Admin','employee'],
+        default:'employee'
+    },
+    department:String,
+    status:{
+        type:String,
+        enum:['active','inactive'],
+        default:'active'
     },
     token:{
         type:String
